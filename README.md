@@ -11,7 +11,5 @@ This project connects farmers with companies to market spoiled and unspoiled cro
 - HTML, CSS, PHP
 - MySQL
 
-## Author
-Divya Sumanvitha Kavuri
 
 
